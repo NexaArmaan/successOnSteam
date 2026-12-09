@@ -373,21 +373,6 @@ Because reviews are clustered within individual games, the pooled chi-square res
 
 ---
 
-### 2. Mann–Whitney U Test
-
-Since gameplay hours are heavily right-skewed, a non-parametric Mann–Whitney U test was used to compare playtime distributions between positive and negative reviewers.
-
-| Recommendation | Median Playtime |
-|---|---:|
-| Positive | 11.4 hours |
-| Negative | 5.4 hours |
-
-**p-value:** 4.58 × 10⁻⁵⁶
-
-Positive reviewers generally had higher gameplay hours than negative reviewers in the collected sample.
-
----
-
 ### 3. Within-Game Statistical Analysis
 
 An additional analysis was performed to determine whether the relationship between playtime and recommendations remained present when comparing reviewers of the same game.
